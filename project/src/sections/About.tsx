@@ -1,5 +1,6 @@
 import { ArrowUpRight, MapPin } from 'lucide-react';
 import { SectionHeading } from '@/components/SectionHeading';
+import mithalPortrait from "../../images/mithal-portfolio.png";
 
 export function About() {
   return (
@@ -44,8 +45,8 @@ export function About() {
         <div className="about-visual" data-reveal>
           <div className="about-visual__frame">
             <img
-              src="/images/mithal-portfolio.png"
-              alt="Mithal — Computer Science Engineering student"
+                src={mithalPortrait}
+                alt="Mithal – Computer Science Engineering student"
             />
 
             <div className="about-visual__stamp">
