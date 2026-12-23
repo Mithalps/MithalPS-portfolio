@@ -180,7 +180,7 @@ export const education: Education[] = [
 ];
 
 export const socialLinks = {
-  linkedin: 'www.linkedin.com/in/mithal-p-shetty-5586692a6',
+  linkedin: 'https://www.linkedin.com/in/mithal-p-shetty-5586692a6/',
   github: 'https://github.com/Mithalps',
   email: 'mailto:shettymithal@gmail.com',
 };
